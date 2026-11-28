@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея — CAFEIN Бердичів</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">CAFEIN</a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Меню</a></li>
+                    <li><a href="gallery.html" class="active" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="header-controls">
+                <div class="lang-switcher">
+                    <button data-lang="uk" class="lang-btn active">UA</button>
+                    <button data-lang="ru" class="lang-btn">RU</button>
+                    <button data-lang="en" class="lang-btn">EN</button>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 data-i18n="gallery_page_title">Фотогалерея</h1>
+                <p data-i18n="gallery_page_subtitle">Атмосфера, напої та затишні моменти у CAFEIN</p>
+            </div>
+        </section>
+
+        <section class="gallery-section section">
+            <div class="container">
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="images/photo-01.png" alt="Фото закладу CAFEIN" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-02.jpg" alt="Фото закладу CAFEIN" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-03.webp" alt="Фото закладу CAFEIN" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-04.webp" alt="Фото закладу CAFEIN" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-05.jpg" alt="Фото закладу CAFEIN" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-06.webp" alt="Фото закладу CAFEIN" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-07.webp" alt="Фото закладу CAFEIN" loading="lazy">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/photo-08.png" alt="Фото закладу CAFEIN" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="footer-logo">CAFEIN</a>
+                <p data-i18n="footer_desc">Сучасна кав’ярня у Бердичеві.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_nav_title">Навігація</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Меню</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_contacts_title">Контакти</h4>
+                <p>вулиця Вінницька, 53, Бердичів, Житомирська область, Україна, 13300</p>
+                <p data-i18n="footer_hours">Пн-Нд: 08:00 - 21:00</p>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/cafein.berdychiv/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2024 CAFEIN Бердичів. <span data-i18n="rights">Усі права захищені.</span></p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
